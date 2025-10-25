@@ -12,7 +12,7 @@ I thrive on **Python, SQL, Tableau, Power BI, and Excel**, and I love solving co
 - 📍 Location: Dehradun, Uttarakhand, India  
 - 📧 Email: n.shikha007@gmail.com  
 - 📱 Phone: +91 9410162254  
-- 🌐 [LinkedIn](YOUR_LINKEDIN_URL) | [GitHub](YOUR_GITHUB_URL)  
+- 🌐 [LinkedIn](www.linkedin.com/in/shikha-nautiyal) | 
 
 ---
 
@@ -74,4 +74,4 @@ Business Analytics | Marketing Analytics | Financial Services | Data Automation 
 
 ## 📬 Connect with Me
 Let’s turn data into stories and insights into action!  
-[LinkedIn](YOUR_LINKEDIN_URL) | [GitHub](YOUR_GITHUB_URL)
+[LinkedIn](www.linkedin.com/in/shikha-nautiyal) | 
